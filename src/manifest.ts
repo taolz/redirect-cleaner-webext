@@ -39,6 +39,7 @@ export async function getManifest() {
       'storage',
       'activeTab',
       'sidePanel',
+      'webNavigation',
     ],
     host_permissions: ['*://*/*'],
     content_scripts: [
